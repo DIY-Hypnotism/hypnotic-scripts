@@ -13,20 +13,35 @@
 #
 # Web: https://sourceforge.net/projects/vhypno/files/Virtual%20Hypnotist/
 
-%NAME% I am going to reinforce an existing [[emph +]]trigger[[emph -]] or teach you a new [[emph +]]trigger[[emph -]] for emergencies right [[emph +]]now.[[emph -]]   [[slnc 1000]]
-%NAME%, the trigger is called [[emph +]]revert [[slnc 200]] to [[slnc 200]] normal[[emph -]] [[slnc 200]].   [[slnc 2000]]
-Say it out loud with me, %NAME%, the trigger is called [[emph +]]revert [[slnc 200]] to [[slnc 200]] normal[[emph -]] [[slnc 200]].   [[slnc 2000]]
-Say it out loud with me, %NAME%, the trigger is called [[emph +]]revert [[slnc 200]] to [[slnc 200]] normal[[emph -]] [[slnc 200]].   [[slnc 2000]]
-This trigger is going deep, deep, and oh so [[emph +]]permanently[[emph -]] deep into your subconscious mind.  It is there to protect you at all times.   [[slnc 2000]]
-%NAME%, here is the conditions it applies to...   [[slnc 2000]]
-1.   [[slnc 1000]]   You have been instructed to do it either directly or via a post-hypnotic suggestion.   [[slnc 2000]]
-2.   [[slnc 1000]]   If you hear [[emph +]]no [[slnc 200]] [[emph +]]instructions [[slnc 200]] or [[slnc 200]] commands [[slnc 200]] for [[slnc 200]] fifteen [[slnc 200]] minutes[[emph -]] of time.   [[slnc 1000]]
-3.   [[slnc 1000]]   If you feel you are in eminent danger of any type.   [[slnc 2000]]
-%NAME%, here is what you will do if this trigger is invoked.   [[slnc 2000]]
-You will awake immediately completely refreshed.   [[slnc 2000]]
-You will awaken fully.   [[slnc 2000]]
-You will be completely normal.   [[slnc 2000]]
-You will be alert.   [[slnc 2000]]
-You will be fully aware.   [[slnc 2000]]
-All [[emph +]]active triggers[[emph -]] or [[emph +]]active keywords[[emph -]] will be cancelled.   [[slnc 2000]]
-Answer [[emph +]]yes[[emph -]] out loud now to indicate you understand.  [[slnc 2000]]
+%NAME% I am going to reinforce an existing <emphasis>trigger</emphasis> or teach you a new <emphasis>trigger</emphasis> for emergencies right <emphasis>now.</emphasis>   <break time="1000" />
+%NAME%, the trigger is called <emphasis>revert <break time="200" /> to <break time="200" /> normal</emphasis> <break time="200" />.   <break time="2000" />
+Say it out loud with me, %NAME%, the trigger is called <emphasis>revert <break time="200" /> to <break time="200" /> normal</emphasis> <break time="200" />.   <break time="2000" />
+Say it out loud with me, %NAME%, the trigger is called <emphasis>revert <break time="200" /> to <break time="200" /> normal</emphasis> <break time="200" />.   <break time="2000" />
+This trigger is going deep, deep, and oh so <emphasis>permanently</emphasis> deep into your subconscious mind.  It is there to protect you at all times.   <break time="2000" />
+%NAME%, here is the conditions it applies to...
+
+1.   
+You have been instructed to do it either directly or via a post-hypnotic suggestion.
+
+2.   
+If you hear <emphasis>no <break time="200" /> instructions <break time="200" /> or <break time="200" /> commands <break time="200" /> for <break time="200" /> fifteen <break time="200" /> minutes</emphasis> of time.   <break time="1000" />
+
+3.   
+If you feel you are in eminent danger of any type. 
+
+%NAME%, here is what you will do if this trigger is invoked.
+
+You will awake immediately completely refreshed. 
+
+You will awaken fully.
+
+You will be completely normal.
+
+You will be alert.
+
+You will be fully aware.
+
+All <emphasis>active triggers</emphasis> or <emphasis>active keywords</emphasis> will be cancelled.
+
+Answer <emphasis>yes</emphasis> out loud now to indicate you understand.
+
